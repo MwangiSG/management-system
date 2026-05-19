@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopPro - Activity Log</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><header>
+    <div class="header">
+  <h2><i class="fas fa-history"></i> Activity Log</h2>
+  <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+    <span id="currentUser"></span>
+    <button onclick="clearActivityLog()" class="btn-danger">
+      <i class="fas fa-trash"></i> Clear Log
+    </button>
+    <button onclick="logout()" class="btn-logout">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+  </div>
+</div>
+</header>
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <div class="logo">ShopPro v5.2</div>
+    <a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+    <a href="stock.html"><i class="fas fa-boxes"></i> Stock</a>
+    <a href="attendance.html"><i class="fas fa-clock"></i> Attendance</a>
+    <a href="users.html"><i class="fas fa-users"></i> Users</a>
+    <a href="reports.html"><i class="fas fa-chart-bar"></i> Reports</a>
+    <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+    <a href="logs.html" class="active"><i class="fas fa-history"></i> Activity Log</a>
+    <div class="dark-mode-toggle" onclick="toggleDarkMode()">
+      <i id="darkModeIcon" class="fas fa-moon"></i> Dark Mode
+    </div>
+  </div>
+
+  <!-- Mobile sidebar toggle -->
+  <button class="sidebar-toggle" onclick="toggleSidebar()">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="header">
+      <h2><i class="fas fa-history"></i> Activity Log</h2>
+      <div>
+        <span id="currentUser"></span>
+        <button onclick="clearActivityLog()" class="btn btn-danger" style="margin-left:10px;">
+          <i class="fas fa-trash"></i> Clear Log
+        </button>
+        <button onclick="logout()" class="btn btn-danger" style="margin-left:5px;">
+          <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table id="logsTable">
+        <thead>
+          <tr>
+            <th>Timestamp</th>
+            <th>User</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Populated by JavaScript -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="main-content">
+  <!-- Updated header with new classes -->
+  <div class="logs-header">
+    <h2><i class="fas fa-history"></i> Activity Log</h2>
+    <div class="header-actions">
+      <span id="currentUser"></span>
+      <button onclick="clearActivityLog()" class="btn-clear">
+        <i class="fas fa-trash"></i> Clear Log
+      </button>
+      <button onclick="logout()" class="btn-logout">
+        <i class="fas fa-sign-out-alt"></i> Logout
+      </button>
+    </div>
+  </div>
+
+  <!-- Updated table container -->
+  <div class="logs-table-container">
+    <table id="logsTable">
+      <thead>
+        <tr>
+          <th>Timestamp</th>
+          <th>User</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Populated by JavaScript -->
+      </tbody>
+    </table>
+  </div>
+</div>
+
+  <script src="main.js"></script>
+</body>
+</html>

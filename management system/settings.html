@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - ShopPro</title>
+    <div class="dark-mode-toggle" onclick="toggleDarkMode()">
+  <i id="darkModeIcon" class="fas fa-moon"></i> Dark Mode
+</div>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <div class="dark-mode-toggle" onclick="toggleDarkMode()">
+
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <i class="fas fa-store"></i>
+                <span>ShopPro</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="nav-item">
+                    <i class="fas fa-th-large"></i> Dashboard
+                </a>
+                <a href="stock.html" class="nav-item">
+                    <i class="fas fa-boxes"></i> Stock Management
+                </a>
+                <a href="attendance.html" class="nav-item">
+                    <i class="fas fa-user-clock"></i> Attendance
+                </a>
+                <a href="users.html" class="nav-item">
+                    <i class="fas fa-users"></i> Users
+                </a>
+                <a href="reports.html" class="nav-item">
+                    <i class="fas fa-chart-bar"></i> Reports
+                </a>
+                <a href="settings.html" class="nav-item active">
+                    <i class="fas fa-cog"></i> Settings
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <button onclick="logout()" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <button class="menu-toggle" onclick="toggleSidebar()">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h2>Settings</h2>
+            </header>
+
+            <div class="content-area">
+                <div class="card">
+                    <h3>Profile Settings</h3>
+                    <div id="profileInfo"></div>
+                </div>
+                <div class="card" style="margin-top: 20px;">
+                    <h3>Change Password</h3>
+                    <form id="changePasswordForm">
+                        <div class="form-group">
+                            <label>Current Password</label>
+                            <input type="password" id="currentPassword" required>
+                        </div>
+                        <div class="form-group">
+                            <label>New Password</label>
+                            <input type="password" id="newPassword" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Confirm New Password</label>
+                            <input type="password" id="confirmNewPassword" required>
+                        </div>
+                        <button type="submit" class="btn-submit">Update Password</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!-- Permissions Management (only visible to admins) -->
+<div id="permissionsPanel" style="display:none; margin-top: 40px;">
+  <h3><i class="fas fa-user-shield"></i> User Permissions</h3>
+  <div id="permissionsList" class="table-container"></div>
+</div>
+    <script src="js/main.js"></script>
+    <div class="dark-mode-toggle" style="padding: 15px 20px; color: #b0bec5; cursor: pointer;" onclick="toggleDarkMode()">
+  <i id="darkModeIcon" class="fas fa-moon"></i> <span>Dark Mode</span>
+</div>
+</body>
+</html>
